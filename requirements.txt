@@ -1,0 +1,15 @@
+# ============================================================================
+# Core Dependencies - Egress E2E Test Framework
+# ============================================================================
+
+# Testing Framework
+pytest>=7.4.0
+
+# HTTP Client (HTTP/1.1 + HTTP/2)
+httpx[http2]>=0.27.0
+
+# Configuration (YAML)
+pyyaml>=6.0
+
+# Test Reports
+allure-pytest>=2.13.0

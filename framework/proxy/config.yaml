@@ -1,0 +1,5 @@
+# Forward Proxy E2E Test Framework - Configuration
+
+proxy:
+  host: 47.251.6.245
+  port: 8090
